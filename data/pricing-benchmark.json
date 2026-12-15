@@ -1,0 +1,1668 @@
+{
+  "schemaVersion": "2026-12-v1",
+  "generatedAt": "2026-12-15T13:06:23Z",
+  "sourceUrl": "https://4aifan.com/",
+  "stats": {
+    "rankedSites": 8,
+    "collectingSites": 3,
+    "activeCategories": 9,
+    "totalCategories": 10
+  },
+  "categories": [
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "order": 1,
+      "modelCount": 3,
+      "quotedSiteCount": 6
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "order": 2,
+      "modelCount": 3,
+      "quotedSiteCount": 7
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "order": 3,
+      "modelCount": 2,
+      "quotedSiteCount": 7
+    },
+    {
+      "slug": "grok",
+      "name": "Grok",
+      "order": 4,
+      "modelCount": 1,
+      "quotedSiteCount": 5
+    },
+    {
+      "slug": "glm",
+      "name": "GLM",
+      "order": 5,
+      "modelCount": 1,
+      "quotedSiteCount": 4
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "order": 6,
+      "modelCount": 2,
+      "quotedSiteCount": 4
+    },
+    {
+      "slug": "kimi",
+      "name": "Kimi",
+      "order": 7,
+      "modelCount": 1,
+      "quotedSiteCount": 5
+    },
+    {
+      "slug": "qwen",
+      "name": "千问",
+      "order": 8,
+      "modelCount": 2,
+      "quotedSiteCount": 2
+    },
+    {
+      "slug": "image",
+      "name": "图片生成",
+      "order": 9,
+      "modelCount": 1,
+      "quotedSiteCount": 4
+    },
+    {
+      "slug": "video",
+      "name": "视频生成",
+      "order": 10,
+      "modelCount": 1,
+      "quotedSiteCount": 0
+    }
+  ],
+  "sites": [
+    {
+      "slug": "302-ai",
+      "name": "302.AI",
+      "status": "collecting",
+      "detailUrl": "https://4aifan.com/sites/302-ai",
+      "paymentMethods": [
+        "alipay"
+      ],
+      "refundable": false,
+      "invoiceAvailable": false
+    },
+    {
+      "slug": "88api-ai",
+      "name": "88API",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/88api-ai",
+      "paymentMethods": [
+        "alipay",
+        "usdt"
+      ],
+      "refundable": false,
+      "invoiceAvailable": true,
+      "qualityScore": 88,
+      "uptime7d": 99.5,
+      "avgLatencyMs": 1500
+    },
+    {
+      "slug": "closeai-asia-com",
+      "name": "CloseAI",
+      "status": "collecting",
+      "detailUrl": "https://4aifan.com/sites/closeai-asia-com",
+      "paymentMethods": [
+        "alipay",
+        "wechat",
+        "bank_transfer"
+      ],
+      "refundable": false,
+      "invoiceAvailable": true
+    },
+    {
+      "slug": "coderplan-ai",
+      "name": "CoderPlan",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/coderplan-ai",
+      "paymentMethods": [
+        "alipay",
+        "wechat"
+      ],
+      "refundable": true,
+      "invoiceAvailable": false
+    },
+    {
+      "slug": "kkaiapi-com",
+      "name": "Kkaiapi",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/kkaiapi-com",
+      "paymentMethods": [
+        "alipay",
+        "wechat"
+      ],
+      "refundable": false,
+      "invoiceAvailable": false
+    },
+    {
+      "slug": "mixroute-ai",
+      "name": "MixRoute",
+      "status": "collecting",
+      "detailUrl": "https://4aifan.com/sites/mixroute-ai",
+      "paymentMethods": [],
+      "refundable": false,
+      "invoiceAvailable": false
+    },
+    {
+      "slug": "poixe-com",
+      "name": "Poixe AI",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/poixe-com",
+      "paymentMethods": [
+        "alipay",
+        "wechat",
+        "bank_transfer"
+      ],
+      "refundable": false,
+      "invoiceAvailable": true,
+      "qualityScore": 90.5,
+      "uptime7d": 100,
+      "avgLatencyMs": 900
+    },
+    {
+      "slug": "poloai-top",
+      "name": "PoloAPI",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/poloai-top",
+      "paymentMethods": [
+        "alipay",
+        "wechat"
+      ],
+      "refundable": false,
+      "invoiceAvailable": false
+    },
+    {
+      "slug": "runtoken-ai",
+      "name": "RunToken",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/runtoken-ai",
+      "paymentMethods": [],
+      "refundable": false,
+      "invoiceAvailable": false,
+      "qualityScore": 88,
+      "uptime7d": 99.5,
+      "avgLatencyMs": 1500
+    },
+    {
+      "slug": "xiu-ai",
+      "name": "XiuRouter",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/xiu-ai",
+      "paymentMethods": [
+        "alipay",
+        "wechat"
+      ],
+      "refundable": false,
+      "invoiceAvailable": false
+    },
+    {
+      "slug": "xty-app",
+      "name": "AiCore API (XTY)",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/xty-app",
+      "paymentMethods": [
+        "alipay",
+        "wechat"
+      ],
+      "refundable": false,
+      "invoiceAvailable": false
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "displayName": "Claude Opus 5.5",
+      "category": "claude",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 36,
+        "output": 180
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude-ultra (0.45x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.8,
+            "output": 9
+          },
+          "healthSource": "untested",
+          "discount": 0.05
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude-super (0.9x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.6,
+            "output": 18
+          },
+          "healthSource": "untested",
+          "discount": 0.1
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Claude-code稳定",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 4,
+            "output": 20
+          },
+          "healthSource": "untested",
+          "discount": 0.1111
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Claude Max池 可外接",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 7,
+            "output": 35
+          },
+          "healthSource": "untested",
+          "discount": 0.1944
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Claude-code优质",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 7.2,
+            "output": 36
+          },
+          "healthSource": "untested",
+          "discount": 0.2
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude官方 (1.85x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 7.4,
+            "output": 37
+          },
+          "healthSource": "untested",
+          "discount": 0.2056
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 8.1,
+            "output": 40.5
+          },
+          "healthSource": "untested",
+          "discount": 0.225
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 9.6,
+            "output": 48
+          },
+          "healthSource": "untested",
+          "discount": 0.2667
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Anthropic官K",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 16.8,
+            "output": 84
+          },
+          "healthSource": "untested",
+          "discount": 0.4667
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Claude-官",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 20,
+            "output": 100
+          },
+          "healthSource": "untested",
+          "discount": 0.5556
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 23.2,
+            "output": 116
+          },
+          "healthSource": "untested",
+          "discount": 0.6444
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 29,
+            "output": 145
+          },
+          "healthSource": "untested",
+          "discount": 0.8056
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 29.2,
+            "output": 146
+          },
+          "healthSource": "untested",
+          "discount": 0.8111
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 1.8,
+        "output": 9
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 8.1,
+        "output": 40.5
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "displayName": "Claude Sonnet 5.5",
+      "category": "claude",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 21.6,
+        "output": 108
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude-ultra (0.45x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.9,
+            "output": 4.5
+          },
+          "healthSource": "untested",
+          "discount": 0.0417
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude-super (0.9x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.8,
+            "output": 9
+          },
+          "healthSource": "untested",
+          "discount": 0.0833
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Claude-code稳定",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2,
+            "output": 10
+          },
+          "healthSource": "untested",
+          "discount": 0.0926
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Claude Max池 可外接",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.5,
+            "output": 17.5
+          },
+          "healthSource": "untested",
+          "discount": 0.162
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Claude-code优质",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.6,
+            "output": 18
+          },
+          "healthSource": "untested",
+          "discount": 0.1667
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude官方 (1.85x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.7,
+            "output": 18.5
+          },
+          "healthSource": "untested",
+          "discount": 0.1713
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 4.05,
+            "output": 20.25
+          },
+          "healthSource": "untested",
+          "discount": 0.1875
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 4.8,
+            "output": 24
+          },
+          "healthSource": "untested",
+          "discount": 0.2222
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Anthropic官K",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 8.4,
+            "output": 42
+          },
+          "healthSource": "untested",
+          "discount": 0.3889
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Claude-官",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 10,
+            "output": 50
+          },
+          "healthSource": "untested",
+          "discount": 0.463
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 11.6,
+            "output": 58
+          },
+          "healthSource": "untested",
+          "discount": 0.537
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.5,
+            "output": 72.5
+          },
+          "healthSource": "untested",
+          "discount": 0.6713
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.6,
+            "output": 73
+          },
+          "healthSource": "untested",
+          "discount": 0.6759
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.9,
+        "output": 4.5
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 4.05,
+        "output": 20.25
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "displayName": "Claude Haiku 5.5",
+      "category": "claude",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.72,
+        "output": 3.6
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude-ultra (0.45x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.045,
+            "output": 0.225
+          },
+          "healthSource": "untested",
+          "discount": 0.0625
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude-super (0.9x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.09,
+            "output": 0.45
+          },
+          "healthSource": "untested",
+          "discount": 0.125
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Claude Max池 可外接",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.175,
+            "output": 0.875
+          },
+          "healthSource": "untested",
+          "discount": 0.2431
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "claude官方 (1.85x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.185,
+            "output": 0.925
+          },
+          "healthSource": "untested",
+          "discount": 0.2569
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Anthropic官K",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.42,
+            "output": 2.1
+          },
+          "healthSource": "untested",
+          "discount": 0.5833
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.675,
+            "output": 3.375
+          },
+          "healthSource": "untested",
+          "discount": 0.9375
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.73,
+            "output": 3.65
+          },
+          "healthSource": "untested",
+          "discount": 1.0139
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.2,
+            "output": 6
+          },
+          "healthSource": "untested",
+          "discount": 1.6667
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.045,
+        "output": 0.225
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.3025,
+        "output": 1.5125
+      }
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "displayName": "GPT-6.2 Astra",
+      "category": "chatgpt",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 36,
+        "output": 144
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "codex (0.35x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.8,
+            "output": 14
+          },
+          "healthSource": "untested",
+          "discount": 0.0778
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.78,
+            "output": 18.9
+          },
+          "healthSource": "untested",
+          "discount": 0.105
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "codex企业 (0.5x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 4,
+            "output": 20
+          },
+          "healthSource": "untested",
+          "discount": 0.1111
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 6.4,
+            "output": 32
+          },
+          "healthSource": "untested",
+          "discount": 0.1778
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "GPT-不降智",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 11.2,
+            "output": 56
+          },
+          "healthSource": "untested",
+          "discount": 0.3111
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "AZ-GPT-T6号池",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 33.6,
+            "output": 168
+          },
+          "healthSource": "untested",
+          "discount": 0.9333
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 46.4,
+            "output": 232
+          },
+          "healthSource": "untested",
+          "discount": 1.2889
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 58,
+            "output": 290
+          },
+          "healthSource": "untested",
+          "discount": 1.6111
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 2.8,
+        "output": 14
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 8.8,
+        "output": 44.0
+      }
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "displayName": "GPT-6.2 Sol",
+      "category": "chatgpt",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 10.8,
+        "output": 43.2
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "codex (0.35x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.7,
+            "output": 3.5
+          },
+          "healthSource": "untested",
+          "discount": 0.0648
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.945,
+            "output": 4.725
+          },
+          "healthSource": "untested",
+          "discount": 0.0875
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "codex企业 (0.5x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1,
+            "output": 5
+          },
+          "healthSource": "untested",
+          "discount": 0.0926
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.6,
+            "output": 8
+          },
+          "healthSource": "untested",
+          "discount": 0.1481
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "GPT-不降智",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.8,
+            "output": 14
+          },
+          "healthSource": "untested",
+          "discount": 0.2593
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "AZ-GPT-T6号池",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 8.4,
+            "output": 42
+          },
+          "healthSource": "untested",
+          "discount": 0.7778
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 11.6,
+            "output": 58
+          },
+          "healthSource": "untested",
+          "discount": 1.0741
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.5,
+            "output": 72.5
+          },
+          "healthSource": "untested",
+          "discount": 1.3426
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.7,
+        "output": 3.5
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 2.2,
+        "output": 11.0
+      }
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "displayName": "GPT-6.1 Sol",
+      "category": "chatgpt",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 9,
+        "output": 36
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "codex (0.35x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.7,
+            "output": 3.5
+          },
+          "healthSource": "untested",
+          "discount": 0.0778
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.945,
+            "output": 4.725
+          },
+          "healthSource": "untested",
+          "discount": 0.105
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "codex企业 (0.5x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1,
+            "output": 5
+          },
+          "healthSource": "untested",
+          "discount": 0.1111
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.6,
+            "output": 8
+          },
+          "healthSource": "untested",
+          "discount": 0.1778
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "GPT-不降智",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.8,
+            "output": 14
+          },
+          "healthSource": "untested",
+          "discount": 0.3111
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "AZ-GPT-T6号池",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 8.4,
+            "output": 42
+          },
+          "healthSource": "untested",
+          "discount": 0.9333
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 11.6,
+            "output": 58
+          },
+          "healthSource": "untested",
+          "discount": 1.2889
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.5,
+            "output": 72.5
+          },
+          "healthSource": "untested",
+          "discount": 1.6111
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.6,
+            "output": 73
+          },
+          "healthSource": "untested",
+          "discount": 1.6222
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.7,
+        "output": 3.5
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 2.8,
+        "output": 14
+      }
+    },
+    {
+      "id": "gpt-image-2",
+      "displayName": "GPT Image 2",
+      "category": "image",
+      "priceUnit": "per_image",
+      "officialPrice": {
+        "unit": "per_image",
+        "perImage": 0.29
+      },
+      "channels": [
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_image",
+            "perImage": 0.04
+          },
+          "healthSource": "untested",
+          "discount": 0.1379
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "gpt-image (1x)",
+          "price": {
+            "unit": "per_image",
+            "perImage": 0.07
+          },
+          "healthSource": "untested",
+          "discount": 0.2414
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "生图模型",
+          "price": {
+            "unit": "per_image",
+            "perImage": 0.2
+          },
+          "healthSource": "untested",
+          "discount": 0.6897
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_image",
+            "perImage": 0.73
+          },
+          "healthSource": "untested",
+          "discount": 2.5172
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_image",
+        "perImage": 0.04
+      },
+      "medianPrice": {
+        "unit": "per_image",
+        "perImage": 0.135
+      }
+    },
+    {
+      "id": "gemini-4-pro",
+      "displayName": "Gemini 4 Pro",
+      "category": "gemini",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 9,
+        "output": 54
+      },
+      "channels": [],
+      "lowestPrice": null,
+      "medianPrice": null
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "displayName": "Gemini 3.8 Flash",
+      "category": "gemini",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 2.2,
+        "output": 8.6
+      },
+      "channels": [
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.6,
+            "output": 3
+          },
+          "healthSource": "untested",
+          "discount": 0.2727
+        },
+        {
+          "siteSlug": "coderplan-ai",
+          "groupName": "gemini",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.675,
+            "output": 3.375
+          },
+          "healthSource": "untested",
+          "discount": 0.3068
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Gemini",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.75,
+            "output": 3.75
+          },
+          "healthSource": "untested",
+          "discount": 0.3409
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "gemini (0.7x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.05,
+            "output": 5.25
+          },
+          "healthSource": "untested",
+          "discount": 0.4773
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Gemini Vertex",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.1,
+            "output": 10.5
+          },
+          "healthSource": "untested",
+          "discount": 0.9545
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "gemini企业 (2x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3,
+            "output": 15
+          },
+          "healthSource": "untested",
+          "discount": 1.3636
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 4.35,
+            "output": 21.75
+          },
+          "healthSource": "untested",
+          "discount": 1.9773
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 5.4375,
+            "output": 27.1875
+          },
+          "healthSource": "untested",
+          "discount": 2.4716
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 5.475,
+            "output": 25.55
+          },
+          "healthSource": "untested",
+          "discount": 2.4886
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.6,
+        "output": 3
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 2.1,
+        "output": 10.5
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "displayName": "DeepSeek V4.1 Flash",
+      "category": "deepseek",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 1,
+        "output": 4
+      },
+      "channels": [
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.24,
+            "output": 0.96
+          },
+          "healthSource": "untested",
+          "discount": 0.24
+        },
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "DeepSeek (0.45x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.9,
+            "output": 3.6
+          },
+          "healthSource": "untested",
+          "discount": 0.9
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Deepseek开源",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1,
+            "output": 4
+          },
+          "healthSource": "untested",
+          "discount": 1
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Deepseek官转",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.4,
+            "output": 5.6
+          },
+          "healthSource": "untested",
+          "discount": 1.4
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 6.57,
+            "output": 25.55
+          },
+          "healthSource": "untested",
+          "discount": 6.57
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.24,
+        "output": 0.96
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 1,
+        "output": 4
+      }
+    },
+    {
+      "id": "deepseek-r2",
+      "displayName": "DeepSeek R2",
+      "category": "deepseek",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 3,
+        "output": 12
+      },
+      "channels": [],
+      "lowestPrice": null,
+      "medianPrice": null
+    },
+    {
+      "id": "grok-4-7",
+      "displayName": "Grok 4.7",
+      "category": "grok",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 21.6,
+        "output": 108
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "grok (0.2x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.4,
+            "output": 1.2
+          },
+          "healthSource": "untested",
+          "discount": 0.0185
+        },
+        {
+          "siteSlug": "coderplan-ai",
+          "groupName": "grok",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1,
+            "output": 3
+          },
+          "healthSource": "untested",
+          "discount": 0.0463
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Grok",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.8,
+            "output": 8.4
+          },
+          "healthSource": "untested",
+          "discount": 0.1296
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 11.6,
+            "output": 34.8
+          },
+          "healthSource": "untested",
+          "discount": 0.537
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.5,
+            "output": 43.5
+          },
+          "healthSource": "untested",
+          "discount": 0.6713
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14.6,
+            "output": 43.8
+          },
+          "healthSource": "untested",
+          "discount": 0.6759
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 0.4,
+        "output": 1.2
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 7.2,
+        "output": 21.6
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "displayName": "Kimi K3",
+      "category": "kimi",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 20,
+        "output": 100
+      },
+      "channels": [
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Kimi开源",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 10,
+            "output": 50
+          },
+          "healthSource": "untested",
+          "discount": 0.5
+        },
+        {
+          "siteSlug": "xiu-ai",
+          "groupName": "max",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 10.125,
+            "output": 50.625
+          },
+          "healthSource": "untested",
+          "discount": 0.5062
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "or-kimi",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 14,
+            "output": 70
+          },
+          "healthSource": "untested",
+          "discount": 0.7
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 16,
+            "output": 80
+          },
+          "healthSource": "untested",
+          "discount": 0.8
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "首充 (L1)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 17.052,
+            "output": 85.318
+          },
+          "healthSource": "untested",
+          "discount": 0.8526
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "Kimi官转",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 18,
+            "output": 90
+          },
+          "healthSource": "untested",
+          "discount": 0.9
+        },
+        {
+          "siteSlug": "poixe-com",
+          "groupName": "默认 (L0)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 21.315,
+            "output": 106.6475
+          },
+          "healthSource": "untested",
+          "discount": 1.0657
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Svip国内模型",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 24,
+            "output": 120
+          },
+          "healthSource": "untested",
+          "discount": 1.2
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 10,
+        "output": 50
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 16.526,
+        "output": 82.659
+      }
+    },
+    {
+      "id": "glm-5-3",
+      "displayName": "GLM 5.3",
+      "category": "glm",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 4,
+        "output": 16
+      },
+      "channels": [
+        {
+          "siteSlug": "runtoken-ai",
+          "groupName": "GLM (0.45x)",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.6,
+            "output": 12.6
+          },
+          "healthSource": "untested",
+          "discount": 0.9
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "GLM智谱开源",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 4,
+            "output": 14
+          },
+          "healthSource": "untested",
+          "discount": 1
+        },
+        {
+          "siteSlug": "88api-ai",
+          "groupName": "GLM智谱官转",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 5.6,
+            "output": 19.6
+          },
+          "healthSource": "untested",
+          "discount": 1.4
+        },
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 6.4,
+            "output": 22.4
+          },
+          "healthSource": "untested",
+          "discount": 1.6
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "Svip国内模型",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 9.6,
+            "output": 33.6
+          },
+          "healthSource": "untested",
+          "discount": 2.4
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 3.6,
+        "output": 12.6
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 5.6,
+        "output": 19.6
+      }
+    },
+    {
+      "id": "qwen-3-max",
+      "displayName": "Qwen 3 Max",
+      "category": "qwen",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 2.4,
+        "output": 9.6
+      },
+      "channels": [
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "qwen千问",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.2,
+            "output": 12.8
+          },
+          "healthSource": "untested",
+          "discount": 1.3333
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 3.2,
+        "output": 12.8
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 3.2,
+        "output": 12.8
+      }
+    },
+    {
+      "id": "qwen-3-coder",
+      "displayName": "Qwen 3 Coder",
+      "category": "qwen",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 1.6,
+        "output": 6.4
+      },
+      "channels": [
+        {
+          "siteSlug": "xty-app",
+          "groupName": "svip",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.2,
+            "output": 12.8
+          },
+          "healthSource": "untested",
+          "discount": 2
+        },
+        {
+          "siteSlug": "poloai-top",
+          "groupName": "qwen千问",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 8,
+            "output": 32
+          },
+          "healthSource": "untested",
+          "discount": 5
+        }
+      ],
+      "lowestPrice": {
+        "unit": "per_million_tokens",
+        "input": 3.2,
+        "output": 12.8
+      },
+      "medianPrice": {
+        "unit": "per_million_tokens",
+        "input": 5.6,
+        "output": 22.4
+      }
+    },
+    {
+      "id": "seedance-2-5",
+      "displayName": "Seedance 2.5",
+      "category": "video",
+      "priceUnit": "per_second",
+      "officialPrice": {
+        "unit": "per_second",
+        "perSecond": 0.45
+      },
+      "channels": [],
+      "lowestPrice": null,
+      "medianPrice": null
+    }
+  ]
+}
