@@ -1,6 +1,6 @@
 # AI 中转站公开价格基准
 
-更新于 2026-12-17T02:25:09Z。在榜站点 8 家，待测站点 3 家，活跃垂类 10/10。
+更新于 2026-12-18T03:13:36Z。在榜站点 8 家，待测站点 3 家，活跃垂类 10/10。
 
 数据来源 [AI 中转测评](https://4aifan.com/)。[GitHub 数据仓](https://github.com/bORUAN-rgb/ai-api-relay-pricing-benchmark)仅收录公开基准数据。
 
@@ -8,15 +8,15 @@
 
 | 垂类 | 收录模型 | 有报价的在榜站点 |
 | --- | --- | --- |
-| ChatGPT | 3 | 4 |
-| Claude | 3 | 4 |
-| Gemini | 2 | 6 |
-| Grok | 1 | 4 |
-| GLM | 1 | 3 |
-| DeepSeek | 2 | 3 |
-| Kimi | 1 | 4 |
-| 千问 | 2 | 1 |
-| 图片生成 | 1 | 3 |
+| ChatGPT | 3 | 6 |
+| Claude | 3 | 7 |
+| Gemini | 2 | 7 |
+| Grok | 1 | 5 |
+| GLM | 1 | 5 |
+| DeepSeek | 2 | 4 |
+| Kimi | 1 | 6 |
+| 千问 | 2 | 2 |
+| 图片生成 | 1 | 4 |
 | 视频生成 | 1 | 1 |
 
 ## 自然渠道报价
@@ -25,24 +25,25 @@
 
 | 模型 | 最低报价 | 中位报价 | TOP 3 自然渠道 |
 | --- | --- | --- | --- |
-| Claude Opus 5.5 | 输入 ¥1.8 / 输出 ¥9（元/百万 Token） | 输入 ¥4 / 输出 ¥20（元/百万 Token） | RunToken · claude-ultra (0.45x)（输入 ¥1.8 / 输出 ¥9（元/百万 Token），网关探活）；RunToken · claude-super (0.9x)（输入 ¥3.6 / 输出 ¥18（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥4 / 输出 ¥20（元/百万 Token），网关探活） |
-| Claude Sonnet 5.5 | 输入 ¥0.9 / 输出 ¥4.5（元/百万 Token） | 输入 ¥2 / 输出 ¥10（元/百万 Token） | RunToken · claude-ultra (0.45x)（输入 ¥0.9 / 输出 ¥4.5（元/百万 Token），网关探活）；RunToken · claude-super (0.9x)（输入 ¥1.8 / 输出 ¥9（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥2 / 输出 ¥10（元/百万 Token），网关探活） |
-| Claude Haiku 5.5 | 输入 ¥0.045 / 输出 ¥0.225（元/百万 Token） | 输入 ¥0.1 / 输出 ¥0.5（元/百万 Token） | RunToken · claude-ultra (0.45x)（输入 ¥0.045 / 输出 ¥0.225（元/百万 Token），网关探活）；RunToken · claude-super (0.9x)（输入 ¥0.09 / 输出 ¥0.45（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥0.1 / 输出 ¥0.5（元/百万 Token），网关探活） |
-| GPT-6.2 Astra | 输入 ¥2.8 / 输出 ¥14（元/百万 Token） | 输入 ¥3.78 / 输出 ¥18.9（元/百万 Token） | RunToken · codex (0.35x)（输入 ¥2.8 / 输出 ¥14（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥3.78 / 输出 ¥18.9（元/百万 Token），网关探活）；AiCore API (XTY) · svip（输入 ¥6.4 / 输出 ¥32（元/百万 Token），网关探活） |
-| GPT-6.2 Sol | 输入 ¥0.7 / 输出 ¥3.5（元/百万 Token） | 输入 ¥0.945 / 输出 ¥4.725（元/百万 Token） | RunToken · codex (0.35x)（输入 ¥0.7 / 输出 ¥3.5（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥0.945 / 输出 ¥4.725（元/百万 Token），网关探活）；AiCore API (XTY) · svip（输入 ¥1.6 / 输出 ¥8（元/百万 Token），网关探活） |
-| GPT-6.1 Sol | 输入 ¥0.7 / 输出 ¥3.5（元/百万 Token） | 输入 ¥1.2725 / 输出 ¥6.3625（元/百万 Token） | RunToken · codex (0.35x)（输入 ¥0.7 / 输出 ¥3.5（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥0.945 / 输出 ¥4.725（元/百万 Token），网关探活）；AiCore API (XTY) · svip（输入 ¥1.6 / 输出 ¥8（元/百万 Token），网关探活） |
-| Gemini 3.8 Flash | 输入 ¥0.6 / 输出 ¥3（元/百万 Token） | 输入 ¥0.75 / 输出 ¥3.625（元/百万 Token） | AiCore API (XTY) · svip（输入 ¥0.6 / 输出 ¥3（元/百万 Token），网关探活）；CoderPlan · gemini（输入 ¥0.675 / 输出 ¥3.375（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥0.75 / 输出 ¥3.5（元/百万 Token），网关探活） |
-| DeepSeek V4.1 Flash | 输入 ¥0.24 / 输出 ¥0.96（元/百万 Token） | 输入 ¥0.9 / 输出 ¥3.5（元/百万 Token） | AiCore API (XTY) · svip（输入 ¥0.24 / 输出 ¥0.96（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥0.9 / 输出 ¥3.5（元/百万 Token），网关探活）；RunToken · DeepSeek (0.45x)（输入 ¥0.9 / 输出 ¥3.6（元/百万 Token），网关探活） |
-| Grok 4.7 | 输入 ¥0.4 / 输出 ¥1.2（元/百万 Token） | 输入 ¥1.5 / 输出 ¥4.5（元/百万 Token） | RunToken · grok (0.2x)（输入 ¥0.4 / 输出 ¥1.2（元/百万 Token），网关探活）；CoderPlan · grok（输入 ¥1 / 输出 ¥3（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥2 / 输出 ¥6（元/百万 Token），网关探活） |
-| Kimi K3 | 输入 ¥10.125 / 输出 ¥50.625（元/百万 Token） | 输入 ¥15 / 输出 ¥75（元/百万 Token） | XiuRouter · max（输入 ¥10.125 / 输出 ¥50.625（元/百万 Token），网关探活）；PoloAPI · or-kimi（输入 ¥14 / 输出 ¥70（元/百万 Token），网关探活）；AiCore API (XTY) · svip（输入 ¥16 / 输出 ¥80（元/百万 Token），网关探活） |
-| GLM 5.3 | 输入 ¥3.6 / 输出 ¥12.6（元/百万 Token） | 输入 ¥6.4 / 输出 ¥22.4（元/百万 Token） | RunToken · GLM (0.45x)（输入 ¥3.6 / 输出 ¥12.6（元/百万 Token），网关探活）；AiCore API (XTY) · svip（输入 ¥6.4 / 输出 ¥22.4（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥7 / 输出 ¥25（元/百万 Token），网关探活） |
-| Qwen 3 Coder | 输入 ¥3.2 / 输出 ¥12.8（元/百万 Token） | 输入 ¥3.2 / 输出 ¥12.8（元/百万 Token） | AiCore API (XTY) · svip（输入 ¥3.2 / 输出 ¥12.8（元/百万 Token），网关探活） |
+| Claude Opus 5.5 | 输入 ¥1.8 / 输出 ¥9（元/百万 Token） | 输入 ¥7.4 / 输出 ¥37（元/百万 Token） | RunToken · claude-ultra (0.45x)（输入 ¥1.8 / 输出 ¥9（元/百万 Token），网关探活）；RunToken · claude-super (0.9x)（输入 ¥3.6 / 输出 ¥18（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥4 / 输出 ¥20（元/百万 Token），网关探活） |
+| Claude Sonnet 5.5 | 输入 ¥0.9 / 输出 ¥4.5（元/百万 Token） | 输入 ¥3.7 / 输出 ¥18.5（元/百万 Token） | RunToken · claude-ultra (0.45x)（输入 ¥0.9 / 输出 ¥4.5（元/百万 Token），网关探活）；RunToken · claude-super (0.9x)（输入 ¥1.8 / 输出 ¥9（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥2 / 输出 ¥10（元/百万 Token），网关探活） |
+| Claude Haiku 5.5 | 输入 ¥0.045 / 输出 ¥0.225（元/百万 Token） | 输入 ¥0.18 / 输出 ¥0.9（元/百万 Token） | RunToken · claude-ultra (0.45x)（输入 ¥0.045 / 输出 ¥0.225（元/百万 Token），网关探活）；RunToken · claude-super (0.9x)（输入 ¥0.09 / 输出 ¥0.45（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥0.1 / 输出 ¥0.5（元/百万 Token），网关探活） |
+| GPT-6.2 Astra | 输入 ¥2.8 / 输出 ¥14（元/百万 Token） | 输入 ¥8.8 / 输出 ¥44（元/百万 Token） | RunToken · codex (0.35x)（输入 ¥2.8 / 输出 ¥14（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥3.78 / 输出 ¥18.9（元/百万 Token），网关探活）；RunToken · codex企业 (0.5x)（输入 ¥4 / 输出 ¥20（元/百万 Token），网关探活） |
+| GPT-6.2 Sol | 输入 ¥0.7 / 输出 ¥3.5（元/百万 Token） | 输入 ¥2.2 / 输出 ¥11（元/百万 Token） | RunToken · codex (0.35x)（输入 ¥0.7 / 输出 ¥3.5（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥0.945 / 输出 ¥4.725（元/百万 Token），网关探活）；RunToken · codex企业 (0.5x)（输入 ¥1 / 输出 ¥5（元/百万 Token），网关探活） |
+| GPT-6.1 Sol | 输入 ¥0.7 / 输出 ¥3.5（元/百万 Token） | 输入 ¥2 / 输出 ¥10（元/百万 Token） | RunToken · codex (0.35x)（输入 ¥0.7 / 输出 ¥3.5（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥0.945 / 输出 ¥4.725（元/百万 Token），网关探活）；RunToken · codex企业 (0.5x)（输入 ¥1 / 输出 ¥5（元/百万 Token），网关探活） |
+| Gemini 3.8 Flash | 输入 ¥0.6 / 输出 ¥3（元/百万 Token） | 输入 ¥1.05 / 输出 ¥5.25（元/百万 Token） | AiCore API (XTY) · svip（输入 ¥0.6 / 输出 ¥3（元/百万 Token），网关探活）；CoderPlan · gemini（输入 ¥0.675 / 输出 ¥3.375（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥0.75 / 输出 ¥3.5（元/百万 Token），网关探活） |
+| DeepSeek V4.1 Flash | 输入 ¥0.24 / 输出 ¥0.96（元/百万 Token） | 输入 ¥0.9 / 输出 ¥3.6（元/百万 Token） | AiCore API (XTY) · svip（输入 ¥0.24 / 输出 ¥0.96（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥0.9 / 输出 ¥3.5（元/百万 Token），网关探活）；RunToken · DeepSeek (0.45x)（输入 ¥0.9 / 输出 ¥3.6（元/百万 Token），网关探活） |
+| Grok 4.7 | 输入 ¥0.4 / 输出 ¥1.2（元/百万 Token） | 输入 ¥2.4 / 输出 ¥7.2（元/百万 Token） | RunToken · grok (0.2x)（输入 ¥0.4 / 输出 ¥1.2（元/百万 Token），网关探活）；CoderPlan · grok（输入 ¥1 / 输出 ¥3（元/百万 Token），网关探活）；Kkaiapi · default（输入 ¥2 / 输出 ¥6（元/百万 Token），网关探活） |
+| Kimi K3 | 输入 ¥10 / 输出 ¥50（元/百万 Token） | 输入 ¥17.052 / 输出 ¥85.318（元/百万 Token） | 88API · Kimi开源（输入 ¥10 / 输出 ¥50（元/百万 Token），网关探活）；XiuRouter · max（输入 ¥10.125 / 输出 ¥50.625（元/百万 Token），网关探活）；PoloAPI · or-kimi（输入 ¥14 / 输出 ¥70（元/百万 Token），网关探活） |
+| GLM 5.3 | 输入 ¥3.6 / 输出 ¥12.6（元/百万 Token） | 输入 ¥6 / 输出 ¥21（元/百万 Token） | RunToken · GLM (0.45x)（输入 ¥3.6 / 输出 ¥12.6（元/百万 Token），网关探活）；88API · GLM智谱开源（输入 ¥4 / 输出 ¥14（元/百万 Token），网关探活）；88API · GLM智谱官转（输入 ¥5.6 / 输出 ¥19.6（元/百万 Token），网关探活） |
+| Qwen 3 Max | 输入 ¥3.2 / 输出 ¥12.8（元/百万 Token） | 输入 ¥3.2 / 输出 ¥12.8（元/百万 Token） | PoloAPI · qwen千问（输入 ¥3.2 / 输出 ¥12.8（元/百万 Token），网关探活） |
+| Qwen 3 Coder | 输入 ¥3.2 / 输出 ¥12.8（元/百万 Token） | 输入 ¥5.6 / 输出 ¥22.4（元/百万 Token） | AiCore API (XTY) · svip（输入 ¥3.2 / 输出 ¥12.8（元/百万 Token），网关探活）；PoloAPI · qwen千问（输入 ¥8 / 输出 ¥32（元/百万 Token），网关探活） |
 
 ### 元/张
 
 | 模型 | 最低报价 | 中位报价 | TOP 3 自然渠道 |
 | --- | --- | --- | --- |
-| GPT Image 2 | ¥0.04 / 张 | ¥0.07 / 张 | AiCore API (XTY) · svip（¥0.04 / 张，网关探活）；RunToken · gpt-image (1x)（¥0.07 / 张，网关探活）；Kkaiapi · default（¥0.1 / 张，网关探活） |
+| GPT Image 2 | ¥0.04 / 张 | ¥0.085 / 张 | AiCore API (XTY) · svip（¥0.04 / 张，网关探活）；RunToken · gpt-image (1x)（¥0.07 / 张，网关探活）；Kkaiapi · default（¥0.1 / 张，网关探活） |
 
 ### 元/秒
 
@@ -55,13 +56,13 @@
 | 站点 | 支付方式 | 发票 | 退款 | 7 日在线率 | 平均延迟 |
 | --- | --- | --- | --- | --- | --- |
 | [88API](https://4aifan.com/sites/88api-ai) | 支付宝、USDT | 支持 | 不支持 | 99.5% | 1500 ms |
-| [CoderPlan](https://4aifan.com/sites/coderplan-ai) | 支付宝、微信 | 不支持 | 支持 | — | — |
-| [Kkaiapi](https://4aifan.com/sites/kkaiapi-com) | 支付宝、微信 | 不支持 | 不支持 | — | — |
+| [CoderPlan](https://4aifan.com/sites/coderplan-ai) | 支付宝、微信 | 不支持 | 支持 | 99.5% | 1500 ms |
+| [Kkaiapi](https://4aifan.com/sites/kkaiapi-com) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
 | [Poixe AI](https://4aifan.com/sites/poixe-com) | 支付宝、微信、对公转账 | 支持 | 不支持 | 100% | 900 ms |
-| [PoloAPI](https://4aifan.com/sites/poloai-top) | 支付宝、微信 | 不支持 | 不支持 | — | — |
+| [PoloAPI](https://4aifan.com/sites/poloai-top) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
 | [RunToken](https://4aifan.com/sites/runtoken-ai) | — | 不支持 | 不支持 | 99.5% | 1500 ms |
-| [XiuRouter](https://4aifan.com/sites/xiu-ai) | 支付宝、微信 | 不支持 | 不支持 | — | — |
-| [AiCore API (XTY)](https://4aifan.com/sites/xty-app) | 支付宝、微信 | 不支持 | 不支持 | — | — |
+| [XiuRouter](https://4aifan.com/sites/xiu-ai) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
+| [AiCore API (XTY)](https://4aifan.com/sites/xty-app) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
 
 ## 数据口径与免责声明
 
