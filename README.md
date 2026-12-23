@@ -1,6 +1,6 @@
 # AI 中转站公开价格基准
 
-更新于 2026-12-22T02:26:18Z。在榜站点 8 家，待测站点 4 家，活跃垂类 10/10。
+更新于 2026-12-23T02:27:22Z。在榜站点 10 家，待测站点 3 家，活跃垂类 10/10。
 
 数据来源 [AI 中转测评](https://4aifan.com/)。[GitHub 数据仓](https://github.com/bORUAN-rgb/ai-api-relay-pricing-benchmark)仅收录公开基准数据。
 
@@ -8,8 +8,8 @@
 
 | 垂类 | 收录模型 | 有报价的在榜站点 |
 | --- | --- | --- |
-| ChatGPT | 3 | 6 |
-| Claude | 3 | 7 |
+| ChatGPT | 4 | 6 |
+| Claude | 4 | 7 |
 | Gemini | 2 | 7 |
 | Grok | 1 | 5 |
 | GLM | 1 | 5 |
@@ -58,9 +58,11 @@
 | [88API](https://4aifan.com/sites/88api-ai) | 支付宝、USDT | 支持 | 不支持 | 99.5% | 1500 ms |
 | [CoderPlan](https://4aifan.com/sites/coderplan-ai) | 支付宝、微信 | 不支持 | 支持 | 99.5% | 1500 ms |
 | [Kkaiapi](https://4aifan.com/sites/kkaiapi-com) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
+| [墨云 API](https://4aifan.com/sites/myapi-ai-com) | — | 不支持 | 不支持 | — | — |
 | [Poixe AI](https://4aifan.com/sites/poixe-com) | 支付宝、微信、对公转账 | 支持 | 不支持 | 100% | 900 ms |
 | [PoloAPI](https://4aifan.com/sites/poloai-top) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
 | [RunToken](https://4aifan.com/sites/runtoken-ai) | — | 不支持 | 不支持 | 99.5% | 1500 ms |
+| [SAIL API](https://4aifan.com/sites/sub-sailapi-top) | — | 不支持 | 不支持 | — | — |
 | [XiuRouter](https://4aifan.com/sites/xiu-ai) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
 | [AiCore API (XTY)](https://4aifan.com/sites/xty-app) | 支付宝、微信 | 不支持 | 不支持 | 99.5% | 1500 ms |
 

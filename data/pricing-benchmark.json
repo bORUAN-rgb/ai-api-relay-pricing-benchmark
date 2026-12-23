@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2026-12-v1",
-  "generatedAt": "2026-12-22T02:26:18Z",
+  "generatedAt": "2026-12-23T02:27:22Z",
   "sourceUrl": "https://4aifan.com/",
   "stats": {
-    "rankedSites": 8,
-    "collectingSites": 4,
+    "rankedSites": 10,
+    "collectingSites": 3,
     "activeCategories": 10,
     "totalCategories": 10
   },
@@ -13,14 +13,14 @@
       "slug": "chatgpt",
       "name": "ChatGPT",
       "order": 1,
-      "modelCount": 3,
+      "modelCount": 4,
       "quotedSiteCount": 6
     },
     {
       "slug": "claude",
       "name": "Claude",
       "order": 2,
-      "modelCount": 3,
+      "modelCount": 4,
       "quotedSiteCount": 7
     },
     {
@@ -160,6 +160,15 @@
       "invoiceAvailable": false
     },
     {
+      "slug": "myapi-ai-com",
+      "name": "墨云 API",
+      "status": "monitoring",
+      "detailUrl": "https://4aifan.com/sites/myapi-ai-com",
+      "paymentMethods": [],
+      "refundable": false,
+      "invoiceAvailable": false
+    },
+    {
       "slug": "poixe-com",
       "name": "Poixe AI",
       "status": "monitoring",
@@ -205,7 +214,7 @@
     {
       "slug": "sub-sailapi-top",
       "name": "SAIL API",
-      "status": "collecting",
+      "status": "monitoring",
       "detailUrl": "https://4aifan.com/sites/sub-sailapi-top",
       "paymentMethods": [],
       "refundable": false,
@@ -243,6 +252,34 @@
     }
   ],
   "models": [
+    {
+      "id": "claude-opus-5-6",
+      "displayName": "Claude Opus 5.6",
+      "category": "claude",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 36,
+        "output": 180
+      },
+      "channels": [],
+      "lowestPrice": null,
+      "medianPrice": null
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "category": "chatgpt",
+      "priceUnit": "per_million_tokens",
+      "officialPrice": {
+        "unit": "per_million_tokens",
+        "input": 36,
+        "output": 144
+      },
+      "channels": [],
+      "lowestPrice": null,
+      "medianPrice": null
+    },
     {
       "id": "claude-opus-5-5",
       "displayName": "Claude Opus 5.5",
