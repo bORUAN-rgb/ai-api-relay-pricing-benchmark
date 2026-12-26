@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2026-12-v1",
-  "generatedAt": "2026-12-25T02:12:00Z",
+  "generatedAt": "2026-12-26T04:51:18Z",
   "sourceUrl": "https://4aifan.com/",
   "stats": {
-    "rankedSites": 10,
-    "collectingSites": 4,
+    "rankedSites": 11,
+    "collectingSites": 3,
     "activeCategories": 10,
     "totalCategories": 10
   },
@@ -14,28 +14,28 @@
       "name": "ChatGPT",
       "order": 1,
       "modelCount": 4,
-      "quotedSiteCount": 10
+      "quotedSiteCount": 11
     },
     {
       "slug": "claude",
       "name": "Claude",
       "order": 2,
       "modelCount": 4,
-      "quotedSiteCount": 9
+      "quotedSiteCount": 10
     },
     {
       "slug": "gemini",
       "name": "Gemini",
       "order": 3,
       "modelCount": 2,
-      "quotedSiteCount": 8
+      "quotedSiteCount": 9
     },
     {
       "slug": "grok",
       "name": "Grok",
       "order": 4,
       "modelCount": 1,
-      "quotedSiteCount": 6
+      "quotedSiteCount": 7
     },
     {
       "slug": "glm",
@@ -49,7 +49,7 @@
       "name": "DeepSeek",
       "order": 6,
       "modelCount": 2,
-      "quotedSiteCount": 6
+      "quotedSiteCount": 7
     },
     {
       "slug": "kimi",
@@ -70,7 +70,7 @@
       "name": "图片生成",
       "order": 9,
       "modelCount": 1,
-      "quotedSiteCount": 5
+      "quotedSiteCount": 6
     },
     {
       "slug": "video",
@@ -170,10 +170,7 @@
         "bank_transfer"
       ],
       "refundable": false,
-      "invoiceAvailable": true,
-      "qualityScore": 70.3,
-      "uptime7d": 80,
-      "avgLatencyMs": 5000
+      "invoiceAvailable": true
     },
     {
       "slug": "poixe-com",
@@ -221,11 +218,13 @@
     {
       "slug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
       "name": "CDKAPI",
-      "status": "collecting",
+      "status": "monitoring",
       "detailUrl": "https://4aifan.com/sites/site-2489f500-8530-48ba-ae31-bc02a5639fb4",
-      "paymentMethods": [],
+      "paymentMethods": [
+        "bank_transfer"
+      ],
       "refundable": false,
-      "invoiceAvailable": false
+      "invoiceAvailable": true
     },
     {
       "slug": "sub-sailapi-top",
@@ -238,10 +237,7 @@
         "bank_transfer"
       ],
       "refundable": false,
-      "invoiceAvailable": true,
-      "qualityScore": 70.3,
-      "uptime7d": 80,
-      "avgLatencyMs": 5000
+      "invoiceAvailable": true
     },
     {
       "slug": "xiu-ai",
@@ -291,11 +287,11 @@
           "groupName": "claude",
           "price": {
             "unit": "per_million_tokens",
-            "input": 3.84,
-            "output": 19.2
+            "input": 3.92,
+            "output": 19.6
           },
           "healthSource": "untested",
-          "discount": 0.1067
+          "discount": 0.1089
         },
         {
           "siteSlug": "88api-ai",
@@ -305,10 +301,32 @@
             "input": 5.6,
             "output": 28
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1556,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 6.7,
+            "output": 33.5
+          },
+          "healthSource": "untested",
+          "discount": 0.1861
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 专业",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 7,
+            "output": 35
+          },
+          "healthSource": "untested",
+          "discount": 0.1944
         },
         {
           "siteSlug": "poloai-top",
@@ -329,7 +347,7 @@
             "input": 8.1,
             "output": 40.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.225,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -353,7 +371,7 @@
             "input": 16.8,
             "output": 84
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.4667,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -377,7 +395,7 @@
             "input": 23.2,
             "output": 116
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.6444,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -390,7 +408,7 @@
             "input": 29,
             "output": 145
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.8056,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -398,13 +416,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 3.84,
-        "output": 19.2
+        "input": 3.92,
+        "output": 19.6
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 9.6,
-        "output": 48
+        "input": 8.1,
+        "output": 40.5
       }
     },
     {
@@ -419,21 +437,8 @@
       },
       "channels": [
         {
-          "siteSlug": "sub-sailapi-top",
-          "groupName": "plus 不降智（0.05倍率）",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 0.4,
-            "output": 2
-          },
-          "healthSource": "untested",
-          "discount": 0.0111,
-          "uptime7d": 80,
-          "avgLatencyMs": 5000
-        },
-        {
-          "siteSlug": "sub-sailapi-top",
-          "groupName": "优质pro不降智（0.1倍率）",
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 轻量",
           "price": {
             "unit": "per_million_tokens",
             "input": 0.8,
@@ -443,32 +448,8 @@
           "discount": 0.0222
         },
         {
-          "siteSlug": "sub-sailapi-top",
-          "groupName": "高性能pro不降智（0.15倍率）",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 1.2,
-            "output": 6
-          },
-          "healthSource": "untested",
-          "discount": 0.0333
-        },
-        {
-          "siteSlug": "myapi-ai-com",
-          "groupName": "codex",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 1.52,
-            "output": 7.6
-          },
-          "healthSource": "untested",
-          "discount": 0.0422,
-          "uptime7d": 80,
-          "avgLatencyMs": 5000
-        },
-        {
-          "siteSlug": "sub-sailapi-top",
-          "groupName": "企业正价pro不降智（0.2倍率）",
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 专业",
           "price": {
             "unit": "per_million_tokens",
             "input": 1.6,
@@ -476,17 +457,6 @@
           },
           "healthSource": "untested",
           "discount": 0.0444
-        },
-        {
-          "siteSlug": "myapi-ai-com",
-          "groupName": "gpt-enterprise",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 2,
-            "output": 10
-          },
-          "healthSource": "untested",
-          "discount": 0.0556
         },
         {
           "siteSlug": "coderplan-ai",
@@ -507,10 +477,21 @@
             "input": 3.78,
             "output": 18.9
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.105,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.992,
+            "output": 19.96
+          },
+          "healthSource": "untested",
+          "discount": 0.1109
         },
         {
           "siteSlug": "xty-app",
@@ -522,17 +503,6 @@
           },
           "healthSource": "untested",
           "discount": 0.1778
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 8,
-            "output": 40
-          },
-          "healthSource": "untested",
-          "discount": 0.2222
         },
         {
           "siteSlug": "poloai-top",
@@ -553,7 +523,7 @@
             "input": 11.2,
             "output": 56
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3111,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -566,7 +536,7 @@
             "input": 39.2,
             "output": 196
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.0889,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -579,7 +549,7 @@
             "input": 46.4,
             "output": 232
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.2889,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -592,7 +562,7 @@
             "input": 58,
             "output": 290
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.6111,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -600,13 +570,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 0.4,
-        "output": 2
+        "input": 0.8,
+        "output": 4
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 3.78,
-        "output": 18.9
+        "input": 6.4,
+        "output": 32
       }
     },
     {
@@ -621,6 +591,17 @@
       },
       "channels": [
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 轻量",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.4,
+            "output": 7
+          },
+          "healthSource": "untested",
+          "discount": 0.0389
+        },
+        {
           "siteSlug": "runtoken-ai",
           "groupName": "claude-ultra (0.45x)",
           "price": {
@@ -628,10 +609,21 @@
             "input": 1.8,
             "output": 9
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.05,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 标准",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.52,
+            "output": 12.6
+          },
+          "healthSource": "untested",
+          "discount": 0.07
         },
         {
           "siteSlug": "myapi-ai-com",
@@ -652,7 +644,7 @@
             "input": 3.6,
             "output": 18
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -662,24 +654,11 @@
           "groupName": "claude",
           "price": {
             "unit": "per_million_tokens",
-            "input": 3.84,
-            "output": 19.2
+            "input": 3.92,
+            "output": 19.6
           },
           "healthSource": "untested",
-          "discount": 0.1067
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 4,
-            "output": 20
-          },
-          "healthSource": "untested",
-          "discount": 0.1111,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
+          "discount": 0.1089
         },
         {
           "siteSlug": "poloai-top",
@@ -710,13 +689,37 @@
           "groupName": "Claude Max池 可外接",
           "price": {
             "unit": "per_million_tokens",
+            "input": 5.6,
+            "output": 28
+          },
+          "healthSource": "verified_key",
+          "discount": 0.1556,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 6.7,
+            "output": 33.5
+          },
+          "healthSource": "untested",
+          "discount": 0.1861,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 专业",
+          "price": {
+            "unit": "per_million_tokens",
             "input": 7,
             "output": 35
           },
           "healthSource": "untested",
-          "discount": 0.1944,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
+          "discount": 0.1944
         },
         {
           "siteSlug": "poloai-top",
@@ -739,7 +742,7 @@
             "input": 7.4,
             "output": 37
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.2056,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -778,7 +781,7 @@
             "input": 16.8,
             "output": 84
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.4667,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -804,7 +807,7 @@
             "input": 23.2,
             "output": 116
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.6444,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -817,7 +820,7 @@
             "input": 29,
             "output": 145
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.8056,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -825,13 +828,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 1.8,
-        "output": 9
+        "input": 1.4,
+        "output": 7
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 7.1,
-        "output": 35.5
+        "input": 6.7,
+        "output": 33.5
       }
     },
     {
@@ -846,6 +849,17 @@
       },
       "channels": [
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 轻量",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.7,
+            "output": 3.5
+          },
+          "healthSource": "untested",
+          "discount": 0.0324
+        },
+        {
           "siteSlug": "runtoken-ai",
           "groupName": "claude-ultra (0.45x)",
           "price": {
@@ -853,10 +867,21 @@
             "input": 0.9,
             "output": 4.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0417,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 标准",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.26,
+            "output": 6.3
+          },
+          "healthSource": "untested",
+          "discount": 0.0583
         },
         {
           "siteSlug": "myapi-ai-com",
@@ -877,7 +902,7 @@
             "input": 1.8,
             "output": 9
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0833,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -887,24 +912,11 @@
           "groupName": "claude",
           "price": {
             "unit": "per_million_tokens",
-            "input": 1.92,
-            "output": 9.6
+            "input": 1.96,
+            "output": 9.8
           },
           "healthSource": "untested",
-          "discount": 0.0889
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 2,
-            "output": 10
-          },
-          "healthSource": "untested",
-          "discount": 0.0926,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
+          "discount": 0.0907
         },
         {
           "siteSlug": "poloai-top",
@@ -935,13 +947,37 @@
           "groupName": "Claude Max池 可外接",
           "price": {
             "unit": "per_million_tokens",
+            "input": 2.8,
+            "output": 14
+          },
+          "healthSource": "verified_key",
+          "discount": 0.1296,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.35,
+            "output": 16.75
+          },
+          "healthSource": "untested",
+          "discount": 0.1551,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 专业",
+          "price": {
+            "unit": "per_million_tokens",
             "input": 3.5,
             "output": 17.5
           },
           "healthSource": "untested",
-          "discount": 0.162,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
+          "discount": 0.162
         },
         {
           "siteSlug": "poloai-top",
@@ -964,7 +1000,7 @@
             "input": 3.7,
             "output": 18.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1713,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1003,7 +1039,7 @@
             "input": 8.4,
             "output": 42
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3889,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1029,7 +1065,7 @@
             "input": 11.6,
             "output": 58
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.537,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1042,7 +1078,7 @@
             "input": 14.5,
             "output": 72.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.6713,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1050,13 +1086,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 0.9,
-        "output": 4.5
+        "input": 0.7,
+        "output": 3.5
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 3.55,
-        "output": 17.75
+        "input": 3.35,
+        "output": 16.75
       }
     },
     {
@@ -1071,6 +1107,17 @@
       },
       "channels": [
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 轻量",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.035,
+            "output": 0.175
+          },
+          "healthSource": "untested",
+          "discount": 0.0486
+        },
+        {
           "siteSlug": "runtoken-ai",
           "groupName": "claude-ultra (0.45x)",
           "price": {
@@ -1078,10 +1125,21 @@
             "input": 0.045,
             "output": 0.225
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0625,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 标准",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.063,
+            "output": 0.315
+          },
+          "healthSource": "untested",
+          "discount": 0.0875
         },
         {
           "siteSlug": "myapi-ai-com",
@@ -1102,7 +1160,7 @@
             "input": 0.09,
             "output": 0.45
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.125,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1112,39 +1170,48 @@
           "groupName": "claude",
           "price": {
             "unit": "per_million_tokens",
-            "input": 0.096,
-            "output": 0.48
+            "input": 0.098,
+            "output": 0.49
           },
           "healthSource": "untested",
-          "discount": 0.1333
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 0.1,
-            "output": 0.5,
-            "cacheRead": 0.01,
-            "cacheWrite": 0.125
-          },
-          "healthSource": "untested",
-          "discount": 0.1389,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
+          "discount": 0.1361
         },
         {
           "siteSlug": "88api-ai",
           "groupName": "Claude Max池 可外接",
           "price": {
             "unit": "per_million_tokens",
+            "input": 0.14,
+            "output": 0.7
+          },
+          "healthSource": "verified_key",
+          "discount": 0.1944,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.1675,
+            "output": 0.8375
+          },
+          "healthSource": "verified_key",
+          "discount": 0.2326,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Claude 专业",
+          "price": {
+            "unit": "per_million_tokens",
             "input": 0.175,
             "output": 0.875
           },
           "healthSource": "untested",
-          "discount": 0.2431,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
+          "discount": 0.2431
         },
         {
           "siteSlug": "runtoken-ai",
@@ -1154,7 +1221,7 @@
             "input": 0.185,
             "output": 0.925
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.2569,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1167,7 +1234,7 @@
             "input": 0.42,
             "output": 2.1
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.5833,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1180,7 +1247,7 @@
             "input": 0.675,
             "output": 3.375
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.9375,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1193,7 +1260,7 @@
             "input": 1.2,
             "output": 6
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.6667,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1201,13 +1268,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 0.045,
-        "output": 0.225
+        "input": 0.035,
+        "output": 0.175
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 0.1375,
-        "output": 0.6875
+        "input": 0.14,
+        "output": 0.7
       }
     },
     {
@@ -1231,6 +1298,17 @@
           },
           "healthSource": "untested",
           "discount": 0.0111
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 轻量",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.8,
+            "output": 4
+          },
+          "healthSource": "untested",
+          "discount": 0.0222
         },
         {
           "siteSlug": "sub-sailapi-top",
@@ -1266,6 +1344,17 @@
           "discount": 0.0422
         },
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 专业",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.6,
+            "output": 8
+          },
+          "healthSource": "untested",
+          "discount": 0.0444
+        },
+        {
           "siteSlug": "sub-sailapi-top",
           "groupName": "企业正价pro不降智（0.2倍率）",
           "price": {
@@ -1281,11 +1370,11 @@
           "groupName": "gpt-enterprise",
           "price": {
             "unit": "per_million_tokens",
-            "input": 2,
-            "output": 10
+            "input": 2.08,
+            "output": 10.4
           },
           "healthSource": "untested",
-          "discount": 0.0556
+          "discount": 0.0578
         },
         {
           "siteSlug": "runtoken-ai",
@@ -1295,7 +1384,7 @@
             "input": 2.8,
             "output": 14
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0778,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1308,10 +1397,21 @@
             "input": 3.78,
             "output": 18.9
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.105,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 3.992,
+            "output": 19.96
+          },
+          "healthSource": "untested",
+          "discount": 0.1109
         },
         {
           "siteSlug": "runtoken-ai",
@@ -1321,7 +1421,7 @@
             "input": 4,
             "output": 20
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1111,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1334,7 +1434,7 @@
             "input": 6.4,
             "output": 32
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1778,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1347,7 +1447,7 @@
             "input": 11.2,
             "output": 56
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3111,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1357,11 +1457,11 @@
           "groupName": "AZ-GPT-T6号池",
           "price": {
             "unit": "per_million_tokens",
-            "input": 33.6,
-            "output": 168
+            "input": 39.2,
+            "output": 196
           },
-          "healthSource": "untested",
-          "discount": 0.9333,
+          "healthSource": "verified_key",
+          "discount": 1.0889,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -1373,7 +1473,7 @@
             "input": 46.4,
             "output": 232
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.2889,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1386,7 +1486,7 @@
             "input": 58,
             "output": 290
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.6111,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1399,8 +1499,8 @@
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 3.29,
-        "output": 16.45
+        "input": 2.8,
+        "output": 14
       }
     },
     {
@@ -1424,6 +1524,17 @@
           },
           "healthSource": "untested",
           "discount": 0.0093
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 轻量",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.2,
+            "output": 1
+          },
+          "healthSource": "untested",
+          "discount": 0.0185
         },
         {
           "siteSlug": "sub-sailapi-top",
@@ -1459,6 +1570,17 @@
           "discount": 0.0352
         },
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 专业",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.4,
+            "output": 2
+          },
+          "healthSource": "untested",
+          "discount": 0.037
+        },
+        {
           "siteSlug": "sub-sailapi-top",
           "groupName": "企业正价pro不降智（0.2倍率）",
           "price": {
@@ -1474,11 +1596,11 @@
           "groupName": "gpt-enterprise",
           "price": {
             "unit": "per_million_tokens",
-            "input": 0.5,
-            "output": 2.5
+            "input": 0.52,
+            "output": 2.6
           },
           "healthSource": "untested",
-          "discount": 0.0463
+          "discount": 0.0481
         },
         {
           "siteSlug": "runtoken-ai",
@@ -1488,7 +1610,7 @@
             "input": 0.7,
             "output": 3.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0648,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1501,10 +1623,21 @@
             "input": 0.945,
             "output": 4.725
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0875,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.998,
+            "output": 4.99
+          },
+          "healthSource": "untested",
+          "discount": 0.0924
         },
         {
           "siteSlug": "runtoken-ai",
@@ -1514,7 +1647,7 @@
             "input": 1,
             "output": 5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0926,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1527,7 +1660,7 @@
             "input": 1.6,
             "output": 8
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1481,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1540,7 +1673,7 @@
             "input": 2.8,
             "output": 14
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.2593,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1550,11 +1683,11 @@
           "groupName": "AZ-GPT-T6号池",
           "price": {
             "unit": "per_million_tokens",
-            "input": 8.4,
-            "output": 42
+            "input": 9.8,
+            "output": 49
           },
-          "healthSource": "untested",
-          "discount": 0.7778,
+          "healthSource": "verified_key",
+          "discount": 0.9074,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -1566,7 +1699,7 @@
             "input": 11.6,
             "output": 58
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.0741,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1579,7 +1712,7 @@
             "input": 14.5,
             "output": 72.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.3426,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1592,8 +1725,8 @@
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 0.8225,
-        "output": 4.1125
+        "input": 0.7,
+        "output": 3.5
       }
     },
     {
@@ -1617,6 +1750,17 @@
           },
           "healthSource": "untested",
           "discount": 0.0111
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 轻量",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.2,
+            "output": 1
+          },
+          "healthSource": "untested",
+          "discount": 0.0222
         },
         {
           "siteSlug": "sub-sailapi-top",
@@ -1652,6 +1796,17 @@
           "discount": 0.0422
         },
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 专业",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.4,
+            "output": 2
+          },
+          "healthSource": "untested",
+          "discount": 0.0444
+        },
+        {
           "siteSlug": "sub-sailapi-top",
           "groupName": "企业正价pro不降智（0.2倍率）",
           "price": {
@@ -1667,11 +1822,11 @@
           "groupName": "gpt-enterprise",
           "price": {
             "unit": "per_million_tokens",
-            "input": 0.5,
-            "output": 2.5
+            "input": 0.52,
+            "output": 2.6
           },
           "healthSource": "untested",
-          "discount": 0.0556
+          "discount": 0.0578
         },
         {
           "siteSlug": "runtoken-ai",
@@ -1681,7 +1836,7 @@
             "input": 0.7,
             "output": 3.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0778,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1694,8 +1849,21 @@
             "input": 0.945,
             "output": 4.725
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.105,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.998,
+            "output": 4.99
+          },
+          "healthSource": "verified_key",
+          "discount": 0.1109,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -1707,7 +1875,7 @@
             "input": 1,
             "output": 5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1111,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1720,23 +1888,8 @@
             "input": 1.6,
             "output": 8
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1778,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 2,
-            "output": 10,
-            "cacheRead": 0.1,
-            "cacheWrite": 2.5
-          },
-          "healthSource": "untested",
-          "discount": 0.2222,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -1748,7 +1901,7 @@
             "input": 2.8,
             "output": 14
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3111,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1758,11 +1911,11 @@
           "groupName": "AZ-GPT-T6号池",
           "price": {
             "unit": "per_million_tokens",
-            "input": 8.4,
-            "output": 42
+            "input": 9.8,
+            "output": 49
           },
-          "healthSource": "untested",
-          "discount": 0.9333,
+          "healthSource": "verified_key",
+          "discount": 1.0889,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -1774,7 +1927,7 @@
             "input": 11.6,
             "output": 58
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.2889,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1787,7 +1940,7 @@
             "input": 14.5,
             "output": 72.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.6111,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -1800,8 +1953,8 @@
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 0.945,
-        "output": 4.725
+        "input": 0.7,
+        "output": 3.5
       }
     },
     {
@@ -1821,7 +1974,7 @@
             "unit": "per_image",
             "perImage": 0.04
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1379,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1833,7 +1986,7 @@
             "unit": "per_image",
             "perImage": 0.07
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.2414,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1845,10 +1998,20 @@
             "unit": "per_image",
             "perImage": 0.1
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3448,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "GPT 生图",
+          "price": {
+            "unit": "per_image",
+            "perImage": 0.1
+          },
+          "healthSource": "untested",
+          "discount": 0.3448
         },
         {
           "siteSlug": "myapi-ai-com",
@@ -1867,7 +2030,7 @@
             "unit": "per_image",
             "perImage": 0.2
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.6897,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1915,7 +2078,7 @@
             "input": 0.6,
             "output": 3
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.2727,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1928,7 +2091,7 @@
             "input": 0.675,
             "output": 3.375
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3068,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1953,7 +2116,7 @@
             "output": 3.5,
             "cacheRead": 0.075
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3409,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1966,7 +2129,7 @@
             "input": 0.75,
             "output": 3.75
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.3409,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -1979,10 +2142,21 @@
             "input": 1.05,
             "output": 5.25
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.4773,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Gemini",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 1.05,
+            "output": 5.25
+          },
+          "healthSource": "untested",
+          "discount": 0.4773
         },
         {
           "siteSlug": "88api-ai",
@@ -1992,7 +2166,7 @@
             "input": 2.1,
             "output": 10.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.9545,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2005,7 +2179,7 @@
             "input": 3,
             "output": 15
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.3636,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2018,7 +2192,7 @@
             "input": 4.35,
             "output": 21.75
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.9773,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -2031,7 +2205,7 @@
             "input": 5.4375,
             "output": 27.1875
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 2.4716,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -2044,8 +2218,8 @@
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 0.9,
-        "output": 4.5
+        "input": 1.05,
+        "output": 5.25
       }
     },
     {
@@ -2089,7 +2263,7 @@
             "input": 0.24,
             "output": 0.96
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.24,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2106,6 +2280,30 @@
           "discount": 0.3
         },
         {
+          "siteSlug": "myapi-ai-com",
+          "groupName": "glm-enterprise",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.35,
+            "output": 1.4
+          },
+          "healthSource": "untested",
+          "discount": 0.35
+        },
+        {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.3721,
+            "output": 1.4884
+          },
+          "healthSource": "verified_key",
+          "discount": 0.3721,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
           "siteSlug": "sub-sailapi-top",
           "groupName": "自部署-deepseek-满智",
           "price": {
@@ -2115,6 +2313,17 @@
           },
           "healthSource": "untested",
           "discount": 0.4
+        },
+        {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "DeepSeek",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.42,
+            "output": 1.68
+          },
+          "healthSource": "untested",
+          "discount": 0.42
         },
         {
           "siteSlug": "sub-sailapi-top",
@@ -2128,21 +2337,6 @@
           "discount": 0.6
         },
         {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 0.9,
-            "output": 3.5,
-            "cacheRead": 0.018,
-            "cacheWrite": 0.9
-          },
-          "healthSource": "untested",
-          "discount": 0.9,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
-        },
-        {
           "siteSlug": "runtoken-ai",
           "groupName": "DeepSeek (0.45x)",
           "price": {
@@ -2150,7 +2344,7 @@
             "input": 0.9,
             "output": 3.6
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.9,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2163,7 +2357,7 @@
             "input": 1,
             "output": 4
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2187,7 +2381,7 @@
             "input": 1.4,
             "output": 5.6
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.4,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2200,8 +2394,8 @@
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 0.6,
-        "output": 2.4
+        "input": 0.4,
+        "output": 1.6
       }
     },
     {
@@ -2230,6 +2424,17 @@
       },
       "channels": [
         {
+          "siteSlug": "site-2489f500-8530-48ba-ae31-bc02a5639fb4",
+          "groupName": "Grok",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.28,
+            "output": 0.84
+          },
+          "healthSource": "untested",
+          "discount": 0.013
+        },
+        {
           "siteSlug": "runtoken-ai",
           "groupName": "grok (0.2x)",
           "price": {
@@ -2237,7 +2442,7 @@
             "input": 0.4,
             "output": 1.2
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0185,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2261,7 +2466,7 @@
             "input": 1,
             "output": 3
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.0463,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2271,12 +2476,11 @@
           "groupName": "default",
           "price": {
             "unit": "per_million_tokens",
-            "input": 2,
-            "output": 6,
-            "cacheRead": 0.5
+            "input": 1.46,
+            "output": 4.38
           },
-          "healthSource": "untested",
-          "discount": 0.0926,
+          "healthSource": "verified_key",
+          "discount": 0.0676,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -2288,7 +2492,7 @@
             "input": 2.8,
             "output": 8.4
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.1296,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2301,7 +2505,7 @@
             "input": 11.6,
             "output": 34.8
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.537,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -2314,7 +2518,7 @@
             "input": 14.5,
             "output": 43.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.6713,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -2322,13 +2526,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 0.4,
-        "output": 1.2
+        "input": 0.28,
+        "output": 0.84
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 2,
-        "output": 6
+        "input": 1.23,
+        "output": 3.69
       }
     },
     {
@@ -2361,7 +2565,7 @@
             "input": 8.1,
             "output": 40.5
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.405,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2374,7 +2578,7 @@
             "input": 10,
             "output": 50
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.5,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2391,6 +2595,19 @@
           "discount": 0.5
         },
         {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 13.996,
+            "output": 69.98
+          },
+          "healthSource": "verified_key",
+          "discount": 0.6998,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
           "siteSlug": "poloai-top",
           "groupName": "or-kimi",
           "price": {
@@ -2398,7 +2615,7 @@
             "input": 14,
             "output": 70
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.7,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2411,7 +2628,7 @@
             "input": 16,
             "output": 80
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.8,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2424,7 +2641,7 @@
             "input": 17.052,
             "output": 85.318
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.8526,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -2437,21 +2654,7 @@
             "input": 18,
             "output": 90
           },
-          "healthSource": "untested",
-          "discount": 0.9,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 18,
-            "output": 90,
-            "cacheRead": 1.8
-          },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.9,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2464,7 +2667,7 @@
             "input": 21.315,
             "output": 106.6475
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.0657,
           "uptime7d": 100,
           "avgLatencyMs": 900
@@ -2477,7 +2680,7 @@
             "input": 24,
             "output": 120
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.2,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2490,8 +2693,8 @@
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 16,
-        "output": 80
+        "input": 14,
+        "output": 70
       }
     },
     {
@@ -2507,6 +2710,17 @@
       "channels": [
         {
           "siteSlug": "myapi-ai-com",
+          "groupName": "deepseek-enterprise",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 0.9,
+            "output": 3
+          },
+          "healthSource": "untested",
+          "discount": 0.225
+        },
+        {
+          "siteSlug": "myapi-ai-com",
           "groupName": "glm-enterprise",
           "price": {
             "unit": "per_million_tokens",
@@ -2517,6 +2731,19 @@
           "discount": 0.2625
         },
         {
+          "siteSlug": "kkaiapi-com",
+          "groupName": "default",
+          "price": {
+            "unit": "per_million_tokens",
+            "input": 2.8032,
+            "output": 9.8112
+          },
+          "healthSource": "verified_key",
+          "discount": 0.7008,
+          "uptime7d": 99.5,
+          "avgLatencyMs": 1500
+        },
+        {
           "siteSlug": "runtoken-ai",
           "groupName": "GLM (0.45x)",
           "price": {
@@ -2524,7 +2751,7 @@
             "input": 3.6,
             "output": 12.6
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 0.9,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2537,7 +2764,7 @@
             "input": 4,
             "output": 14
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2558,11 +2785,11 @@
           "groupName": "GLM智谱官转",
           "price": {
             "unit": "per_million_tokens",
-            "input": 5.6,
-            "output": 19.6
+            "input": 6.4,
+            "output": 22.4
           },
-          "healthSource": "untested",
-          "discount": 1.4,
+          "healthSource": "verified_key",
+          "discount": 1.6,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -2574,22 +2801,8 @@
             "input": 6.4,
             "output": 22.4
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.6,
-          "uptime7d": 99.5,
-          "avgLatencyMs": 1500
-        },
-        {
-          "siteSlug": "kkaiapi-com",
-          "groupName": "default",
-          "price": {
-            "unit": "per_million_tokens",
-            "input": 7,
-            "output": 25,
-            "cacheRead": 1.8
-          },
-          "healthSource": "untested",
-          "discount": 1.75,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
         },
@@ -2601,7 +2814,7 @@
             "input": 9.6,
             "output": 33.6
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 2.4,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2609,13 +2822,13 @@
       ],
       "lowestPrice": {
         "unit": "per_million_tokens",
-        "input": 1.05,
-        "output": 3.5
+        "input": 0.9,
+        "output": 3
       },
       "medianPrice": {
         "unit": "per_million_tokens",
-        "input": 4.8,
-        "output": 16.8
+        "input": 4,
+        "output": 14
       }
     },
     {
@@ -2637,7 +2850,7 @@
             "input": 3.2,
             "output": 12.8
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.3333,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2673,7 +2886,7 @@
             "input": 3.2,
             "output": 12.8
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 2,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2686,7 +2899,7 @@
             "input": 8,
             "output": 32
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 5,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
@@ -2720,7 +2933,7 @@
             "unit": "per_second",
             "perSecond": 0.6
           },
-          "healthSource": "untested",
+          "healthSource": "verified_key",
           "discount": 1.3333,
           "uptime7d": 99.5,
           "avgLatencyMs": 1500
